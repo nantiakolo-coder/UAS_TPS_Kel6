@@ -1,0 +1,40 @@
+SISTEM MANAJEMEN PROYEK BUDIDAYA KACANG PANJANG
+Versi desain baru — Python + Streamlit
+
+FITUR
+1. Dashboard
+2. Manajemen Proyek
+3. Data Aktivitas
+4. Analisis CPM
+5. Analisis PERT
+6. Jaringan Proyek (AON)
+7. Gantt Chart
+8. Simulasi perubahan durasi
+9. Laporan dan ekspor Excel/CSV
+
+CARA MEMBUKA DI VISUAL STUDIO CODE (WINDOWS)
+1. Ekstrak ZIP ini terlebih dahulu.
+2. Buka Visual Studio Code.
+3. Klik File > Open Folder.
+4. Pilih folder "sistem_budidaya_kacang_panjang" hasil ekstrak.
+5. Buka menu Terminal > New Terminal.
+6. Pastikan terminal berada pada folder yang berisi app.py.
+7. Jalankan instalasi dependensi:
+   py -m pip install streamlit pandas plotly networkx openpyxl
+8. Jalankan aplikasi:
+   py -m streamlit run app.py
+9. Browser akan membuka aplikasi. Jika tidak, buka http://localhost:8501.
+
+PENTING
+- Jangan menjalankan app.py menggunakan tombol Run Python biasa.
+- Jalankan dengan perintah "py -m streamlit run app.py".
+- Jangan memindahkan folder pages atau utils keluar dari folder utama.
+- Database data_proyek.db berada di folder utama dan menyimpan proyek.
+- Buat salinan folder atau database secara berkala sebagai cadangan.
+- Data aktivitas awal adalah contoh/asumsi akademik. Sesuaikan dengan data lapangan atau referensi tugas.
+
+PERUBAHAN PADA VERSI INI
+- Tampilan diseragamkan dengan nuansa hijau dan sidebar navigasi.
+- Semua halaman diinisialisasi dengan data sesi yang sama.
+- Memperbaiki kondisi tampilan halaman yang sebelumnya membuat isi halaman hanya muncul saat data bermasalah.
+- Fungsi analisis CPM, PERT, AON, Gantt, simulasi, dan laporan tetap dipertahankan.
